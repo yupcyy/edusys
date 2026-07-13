@@ -1,0 +1,19 @@
+server:
+  port: 8085
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://sh-cynosdbmysql-grp-9kve5b1w.sql.tencentcdb.com:22723/edusystem
+    username: root
+    password: '!Fish123admin'
+  jackson:
+    time-zone: Asia/Shanghai
+
+  devtools:
+    restart:
+      enabled: true
+
+mybatis-plus:
+  mapper-locations: classpath:mapping/*.xml
+  type-aliases-package: com.rainng.coursesystem.model
